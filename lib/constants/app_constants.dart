@@ -21,7 +21,8 @@ class AppConstants {
 
   static const List<String> caseOptions = [
     'Fire - DECAMS', 
-    'Fire - LARGE', 
+    'Fire - LARGE',
+    'Fire - LARGE INDUSTRIAL',
     'Fire - LARGE MRP', 
     'Fire - MODERATE', 
     'Fire - MINOR', 
@@ -29,7 +30,7 @@ class AppConstants {
     'Fire - MOTOR VECHILES',
     'Fire - TUNNEL',
     'Fire - VEGETATION',
-    'Fire - MVA',
+    'Fire - MOTOR VEHICLE ACCIDENT',
     'Rescue - RTA',
     'Rescue - TTJ', 
     'Rescue - GAS LEAK', 
@@ -37,6 +38,7 @@ class AppConstants {
     'Rescue - LOCKED DOOR', 
     'Rescue - SUICIDE', 
     'Medical - CARDIAC ARREST P1+',
+    'Environmental - SPILLAGE',
     'Environmental - OIL SPILLAGE',
     'Environmental - RTA SPILLAGE',
     'CBRE - CHEMICAL AGENT',

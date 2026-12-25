@@ -29,7 +29,9 @@ const _monthNames = [
 ];
 
 class DecamsFormScreen extends StatefulWidget {
-  const DecamsFormScreen({super.key});
+  final bool manualPersonnelEntry;
+
+  const DecamsFormScreen({super.key, this.manualPersonnelEntry = false});
 
   @override
   State<DecamsFormScreen> createState() => _DecamsFormScreenState();
@@ -43,6 +45,8 @@ class _DecamsFormScreenState extends State<DecamsFormScreen> {
   String? _selectedCaseOf = 'Fire - DECAMS';
   DateTime _selectedDate = DateTime.now();
 
+  final TextEditingController _manualPersonnelController =
+      TextEditingController();
   final TextEditingController _locationController = TextEditingController();
   final TextEditingController _callerNameController = TextEditingController();
   final TextEditingController _incNumberController = TextEditingController();
@@ -80,7 +84,9 @@ class _DecamsFormScreenState extends State<DecamsFormScreen> {
   @override
   void initState() {
     super.initState();
-    _loadPersonnelData();
+    if (!widget.manualPersonnelEntry) {
+      _loadPersonnelData();
+    }
     _loadHideIncDateFormat();
     _loadHideSc();
   }
@@ -207,11 +213,15 @@ class _DecamsFormScreenState extends State<DecamsFormScreen> {
       hideDateFormat: _hideIncDateFormat,
     );
 
+    final scPersonnel = widget.manualPersonnelEntry
+        ? _manualPersonnelController.text.trim().toUpperCase()
+        : '${_selectedPersonnel?.rankAbbreviation ?? ''} '
+              '${_selectedPersonnel?.name ?? ''}'.trim();
+
     final messageParts = <String>[
       '*_${_selectedDate.day} ${_monthNames[_selectedDate.month - 1]} ${_selectedDate.year}_*',
       'Appliance: ${_selectedAppliance ?? 'N/A'}',
-      if (!_hideSc)
-        'SC: ${_selectedPersonnel?.rankAbbreviation ?? ''} ${_selectedPersonnel?.name ?? ''}',
+      if (!_hideSc) 'SC: $scPersonnel',
       'Location: ${_locationController.text.toUpperCase()}',
       'Case of: ${_selectedCaseOf ?? 'N/A'}',
       'Caller name: ${_callerNameController.text.toUpperCase()}',
@@ -272,6 +282,7 @@ class _DecamsFormScreenState extends State<DecamsFormScreen> {
     setState(() {
       _selectedAppliance = null;
       _selectedPersonnel = null;
+      _manualPersonnelController.clear();
       _locationController.clear();
       _selectedCaseOf = 'Fire - DECAMS';
       _callerNameController.clear();
@@ -421,6 +432,8 @@ class _DecamsFormScreenState extends State<DecamsFormScreen> {
                   });
                 },
                 personnelList: _personnelList,
+                manualPersonnelEntry: widget.manualPersonnelEntry,
+                manualPersonnelController: _manualPersonnelController,
                 locationController: _locationController,
                 selectedCaseOf: _selectedCaseOf,
                 onCaseOfChanged: (value) {
@@ -523,6 +536,7 @@ class _DecamsFormScreenState extends State<DecamsFormScreen> {
     _arriveHourController.dispose();
     _arriveMinuteController.dispose();
     _arriveSecondController.dispose();
+    _manualPersonnelController.dispose();
     _locationController.dispose();
     _callerNameController.dispose();
     _incNumberController.dispose();
