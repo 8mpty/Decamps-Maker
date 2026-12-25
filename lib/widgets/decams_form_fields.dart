@@ -9,6 +9,8 @@ class DecamsFormFields extends StatelessWidget {
   final PersonnelModel? selectedPersonnel;
   final ValueChanged<PersonnelModel?> onPersonnelChanged;
   final List<PersonnelModel> personnelList;
+  final bool manualPersonnelEntry;
+  final TextEditingController manualPersonnelController;
   final TextEditingController locationController;
   final String? selectedCaseOf;
   final ValueChanged<String?> onCaseOfChanged;
@@ -21,6 +23,8 @@ class DecamsFormFields extends StatelessWidget {
     required this.selectedPersonnel,
     required this.onPersonnelChanged,
     required this.personnelList,
+    required this.manualPersonnelEntry,
+    required this.manualPersonnelController,
     required this.locationController,
     required this.selectedCaseOf,
     required this.onCaseOfChanged,
@@ -44,19 +48,32 @@ class DecamsFormFields extends StatelessWidget {
           validator: FormValidators.createRequiredValidator('Appliance'),
         ),
         const SizedBox(height: 16),
-        DropdownButtonFormField<PersonnelModel>(
-          initialValue: selectedPersonnel,
-          decoration: const InputDecoration(
-            labelText: 'SC Personnel *',
-            border: OutlineInputBorder(),
+        if (manualPersonnelEntry)
+          TextFormField(
+            controller: manualPersonnelController,
+            textCapitalization: TextCapitalization.characters,
+            decoration: const InputDecoration(
+              labelText: 'SC Personnel *',
+              hintText: 'e.g. MAJ JOHN TAN',
+              // helperText: 'Enter rank and name',
+              border: OutlineInputBorder(),
+            ),
+            validator: FormValidators.createRequiredValidator('SC Personnel'),
+          )
+        else
+          DropdownButtonFormField<PersonnelModel>(
+            initialValue: selectedPersonnel,
+            decoration: const InputDecoration(
+              labelText: 'SC Personnel *',
+              border: OutlineInputBorder(),
+            ),
+            items: _buildPersonnelItems(context),
+            onChanged: onPersonnelChanged,
+            validator: (value) => FormValidators.validateRequired(
+              value?.toString(),
+              'SC Personnel',
+            ),
           ),
-          items: _buildPersonnelItems(context),
-          onChanged: onPersonnelChanged,
-          validator: (value) => FormValidators.validateRequired(
-            value?.toString(),
-            'SC Personnel',
-          ),
-        ),
         const SizedBox(height: 16),
         TextFormField(
           controller: locationController,

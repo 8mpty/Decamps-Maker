@@ -44,14 +44,14 @@ class _HomeScreenState extends State<HomeScreen> {
 
       if (result != null && result.files.isNotEmpty) {
         _fileName = result.files.first.name;
-        
+
         final bytes = result.files.first.bytes;
         if (bytes != null) {
           String fileContents = utf8.decode(bytes);
           var jsonData = jsonDecode(fileContents);
-          
+
           await _storageService.savePersonnelData(jsonData);
-          
+
           if (mounted) {
             _navigateToFormScreen();
           }
@@ -73,11 +73,13 @@ class _HomeScreenState extends State<HomeScreen> {
     }
   }
 
-  void _navigateToFormScreen() {
+  void _navigateToFormScreen({bool manualPersonnelEntry = false}) {
     Navigator.pushReplacement(
       context,
       MaterialPageRoute(
-        builder: (context) => const DecamsFormScreen(),
+        builder: (context) => DecamsFormScreen(
+          manualPersonnelEntry: manualPersonnelEntry,
+        ),
       ),
     );
   }
@@ -130,7 +132,8 @@ class _HomeScreenState extends State<HomeScreen> {
             ),
             const SizedBox(height: 12),
             Text(
-              'Import Personnel JSON file to get started',
+              'Import a Personnel JSON file, or start without importing and '
+              'enter the SC personnel manually.',
               style: Theme.of(context).textTheme.bodyLarge?.copyWith(
                     color: Theme.of(context).colorScheme.onSurface.withValues(alpha: 0.6),
                   ),
@@ -141,6 +144,13 @@ class _HomeScreenState extends State<HomeScreen> {
               onPressed: _importJson,
               icon: const Icon(Icons.file_upload),
               label: const Text('Import JSON'),
+            ),
+            const SizedBox(height: 12),
+            OutlinedButton.icon(
+              onPressed: () =>
+                  _navigateToFormScreen(manualPersonnelEntry: true),
+              icon: const Icon(Icons.edit_outlined),
+              label: const Text('Start Without Importing'),
             ),
           ],
         ),
