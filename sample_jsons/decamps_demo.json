@@ -1,0 +1,699 @@
+{
+  "organization": "Singapore Civil Defence Force",
+  "personnel": {
+    "CFS": {
+      "CPT": [
+        {
+          "name": "MAYA CHOO",
+          "full_rank": "Captain",
+          "hp": null
+        },
+        {
+          "name": "HARVEY KOH",
+          "full_rank": "Captain",
+          "hp": null
+        }
+      ],
+      "MAJ": [
+        {
+          "name": "PRIYA LEE",
+          "full_rank": "Major",
+          "hp": null
+        }
+      ],
+      "LTC": [
+        {
+          "name": "GRACE SULEIMAN",
+          "full_rank": "Lieutenant Colonel",
+          "hp": null
+        },
+        {
+          "name": "ETHAN MENON",
+          "full_rank": "Lieutenant Colonel",
+          "hp": null
+        },
+        {
+          "name": "OLIVER WONG",
+          "full_rank": "Lieutenant Colonel",
+          "hp": null
+        }
+      ],
+      "COL": [
+        {
+          "name": "YASMIN SULEIMAN",
+          "full_rank": "Colonel",
+          "hp": null
+        },
+        {
+          "name": "IRIS TOH",
+          "full_rank": "Colonel",
+          "hp": null
+        }
+      ]
+    },
+    "Firefighters": {
+      "Rota 1": {
+        "LTA": [
+          {
+            "name": "TRISTAN TAN",
+            "full_rank": "Lieutenant",
+            "hp": null
+          },
+          {
+            "name": "TRISTAN RAFIQ",
+            "full_rank": "Lieutenant",
+            "hp": null
+          }
+        ],
+        "WO2": [
+          {
+            "name": "JASON LOW",
+            "full_rank": "Warrant Officer 2",
+            "hp": null
+          },
+          {
+            "name": "GABRIEL MOK",
+            "full_rank": "Warrant Officer 2",
+            "hp": null
+          }
+        ],
+        "WO1": [
+          {
+            "name": "DANIEL TAY",
+            "full_rank": "Warrant Officer 1",
+            "hp": null
+          },
+          {
+            "name": "ELISE ANG",
+            "full_rank": "Warrant Officer 1",
+            "hp": null
+          },
+          {
+            "name": "DARREN LAM",
+            "full_rank": "Warrant Officer 1",
+            "hp": null
+          }
+        ],
+        "SGT3": [
+          {
+            "name": "BENJAMIN YEO",
+            "full_rank": "Sergeant 3",
+            "hp": null
+          }
+        ],
+        "SGT2": [
+          {
+            "name": "LUCY RAHMAN",
+            "full_rank": "Sergeant 2",
+            "hp": null
+          },
+          {
+            "name": "YASMIN MENON",
+            "full_rank": "Sergeant 2",
+            "hp": null
+          },
+          {
+            "name": "SAMUEL KUMAR",
+            "full_rank": "Sergeant 2",
+            "hp": null
+          },
+          {
+            "name": "HARVEY POH",
+            "full_rank": "Sergeant 2",
+            "hp": null
+          }
+        ],
+        "SGT1": [
+          {
+            "name": "GABRIEL SALEH",
+            "full_rank": "Sergeant 1",
+            "hp": null
+          },
+          {
+            "name": "RACHEL PILLAI",
+            "full_rank": "Sergeant 1",
+            "hp": null
+          },
+          {
+            "name": "LUCY LEE",
+            "full_rank": "Sergeant 1",
+            "hp": null
+          }
+        ],
+        "CPL": [
+          {
+            "name": "TARA ONG",
+            "full_rank": "Corporal",
+            "hp": null
+          },
+          {
+            "name": "KAI GOH",
+            "full_rank": "Corporal",
+            "hp": null
+          },
+          {
+            "name": "MAYA YAP",
+            "full_rank": "Corporal",
+            "hp": null
+          }
+        ],
+        "LCP": [
+          {
+            "name": "JASON KUMAR",
+            "full_rank": "Lance Corporal",
+            "hp": null
+          },
+          {
+            "name": "BENJAMIN HO",
+            "full_rank": "Lance Corporal",
+            "hp": null
+          },
+          {
+            "name": "JASON NG",
+            "full_rank": "Lance Corporal",
+            "hp": null
+          }
+        ],
+        "PTE": [
+          {
+            "name": "FARAH KUMAR",
+            "full_rank": "Private",
+            "hp": null
+          },
+          {
+            "name": "RACHEL RAFIQ",
+            "full_rank": "Private",
+            "hp": null
+          },
+          {
+            "name": "BENJAMIN CHOO",
+            "full_rank": "Private",
+            "hp": null
+          },
+          {
+            "name": "LEON HO",
+            "full_rank": "Private",
+            "hp": null
+          },
+          {
+            "name": "HANNAH GOH",
+            "full_rank": "Private",
+            "hp": null
+          },
+          {
+            "name": "CALEB RAHMAN",
+            "full_rank": "Private",
+            "hp": null
+          },
+          {
+            "name": "CHLOE FONG",
+            "full_rank": "Private",
+            "hp": null
+          },
+          {
+            "name": "AMELIA TAY",
+            "full_rank": "Private",
+            "hp": null
+          }
+        ]
+      },
+      "Rota 2": {
+        "LTA": [
+          {
+            "name": "YASMIN ZAINAL",
+            "full_rank": "Lieutenant",
+            "hp": null
+          },
+          {
+            "name": "NATHAN WEE",
+            "full_rank": "Lieutenant",
+            "hp": null
+          },
+          {
+            "name": "JASON TAN",
+            "full_rank": "Lieutenant",
+            "hp": null
+          },
+          {
+            "name": "JASON WONG",
+            "full_rank": "Lieutenant",
+            "hp": null
+          }
+        ],
+        "WO2": [
+          {
+            "name": "LUCY PILLAI",
+            "full_rank": "Warrant Officer 2",
+            "hp": null
+          },
+          {
+            "name": "BENJAMIN KUMAR",
+            "full_rank": "Warrant Officer 2",
+            "hp": null
+          },
+          {
+            "name": "TARA HO",
+            "full_rank": "Warrant Officer 2",
+            "hp": null
+          }
+        ],
+        "WO1": [
+          {
+            "name": "KAI NAIR",
+            "full_rank": "Warrant Officer 1",
+            "hp": null
+          },
+          {
+            "name": "RYAN YEO",
+            "full_rank": "Warrant Officer 1",
+            "hp": null
+          },
+          {
+            "name": "IRIS LIM",
+            "full_rank": "Warrant Officer 1",
+            "hp": null
+          },
+          {
+            "name": "YASMIN TAN",
+            "full_rank": "Warrant Officer 1",
+            "hp": null
+          },
+          {
+            "name": "AARON LAU",
+            "full_rank": "Warrant Officer 1",
+            "hp": null
+          }
+        ],
+        "SGT3": [
+          {
+            "name": "MARCUS YEO",
+            "full_rank": "Sergeant 3",
+            "hp": null
+          },
+          {
+            "name": "VICTOR SALEH",
+            "full_rank": "Sergeant 3",
+            "hp": null
+          },
+          {
+            "name": "JADE TAN",
+            "full_rank": "Sergeant 3",
+            "hp": null
+          }
+        ],
+        "SGT2": [
+          {
+            "name": "NATHAN KUMAR",
+            "full_rank": "Sergeant 2",
+            "hp": null
+          },
+          {
+            "name": "ETHAN PILLAI",
+            "full_rank": "Sergeant 2",
+            "hp": null
+          }
+        ],
+        "SGT1": [
+          {
+            "name": "ELISE WEE",
+            "full_rank": "Sergeant 1",
+            "hp": null
+          },
+          {
+            "name": "YASMIN KUMAR",
+            "full_rank": "Sergeant 1",
+            "hp": null
+          },
+          {
+            "name": "DANIEL ZAINAL",
+            "full_rank": "Sergeant 1",
+            "hp": null
+          }
+        ],
+        "CPL": [
+          {
+            "name": "BENJAMIN POH",
+            "full_rank": "Corporal",
+            "hp": null
+          },
+          {
+            "name": "DARREN MENON",
+            "full_rank": "Corporal",
+            "hp": null
+          },
+          {
+            "name": "KAI MOK",
+            "full_rank": "Corporal",
+            "hp": null
+          }
+        ],
+        "LCP": [
+          {
+            "name": "AIDEN NG",
+            "full_rank": "Lance Corporal",
+            "hp": null
+          },
+          {
+            "name": "VICTOR PILLAI",
+            "full_rank": "Lance Corporal",
+            "hp": null
+          }
+        ],
+        "PTE": [
+          {
+            "name": "CALEB KOH",
+            "full_rank": "Private",
+            "hp": null
+          },
+          {
+            "name": "YASMIN HO",
+            "full_rank": "Private",
+            "hp": null
+          },
+          {
+            "name": "RACHEL MOK",
+            "full_rank": "Private",
+            "hp": null
+          },
+          {
+            "name": "NATHAN LAU",
+            "full_rank": "Private",
+            "hp": null
+          }
+        ]
+      },
+      "Rota 3": {
+        "LTA": [
+          {
+            "name": "ISAAC WONG",
+            "full_rank": "Lieutenant",
+            "hp": null
+          },
+          {
+            "name": "KAI LOW",
+            "full_rank": "Lieutenant",
+            "hp": null
+          }
+        ],
+        "WO2": [
+          {
+            "name": "MARCUS TEO",
+            "full_rank": "Warrant Officer 2",
+            "hp": null
+          },
+          {
+            "name": "JASON POH",
+            "full_rank": "Warrant Officer 2",
+            "hp": null
+          },
+          {
+            "name": "MAYA CHIA",
+            "full_rank": "Warrant Officer 2",
+            "hp": null
+          }
+        ],
+        "WO1": [
+          {
+            "name": "JADE SULEIMAN",
+            "full_rank": "Warrant Officer 1",
+            "hp": null
+          },
+          {
+            "name": "AIDEN TEO",
+            "full_rank": "Warrant Officer 1",
+            "hp": null
+          },
+          {
+            "name": "OLIVER SALEH",
+            "full_rank": "Warrant Officer 1",
+            "hp": null
+          },
+          {
+            "name": "ISAAC ANG",
+            "full_rank": "Warrant Officer 1",
+            "hp": null
+          },
+          {
+            "name": "KAI SIM",
+            "full_rank": "Warrant Officer 1",
+            "hp": null
+          }
+        ],
+        "SGT3": [
+          {
+            "name": "OLIVIA ZAINAL",
+            "full_rank": "Sergeant 3",
+            "hp": null
+          },
+          {
+            "name": "CALEB TAY",
+            "full_rank": "Sergeant 3",
+            "hp": null
+          },
+          {
+            "name": "TRISTAN TOH",
+            "full_rank": "Sergeant 3",
+            "hp": null
+          },
+          {
+            "name": "HANNAH KOH",
+            "full_rank": "Sergeant 3",
+            "hp": null
+          },
+          {
+            "name": "OLIVIA PILLAI",
+            "full_rank": "Sergeant 3",
+            "hp": null
+          },
+          {
+            "name": "JADE KUMAR",
+            "full_rank": "Sergeant 3",
+            "hp": null
+          }
+        ],
+        "SGT2": [
+          {
+            "name": "GABRIEL CHOO",
+            "full_rank": "Sergeant 2",
+            "hp": null
+          },
+          {
+            "name": "FELIX ONG",
+            "full_rank": "Sergeant 2",
+            "hp": null
+          }
+        ],
+        "SGT1": [
+          {
+            "name": "DANIEL TAN",
+            "full_rank": "Sergeant 1",
+            "hp": null
+          },
+          {
+            "name": "CHLOE ONG",
+            "full_rank": "Sergeant 1",
+            "hp": null
+          }
+        ],
+        "CPL": [
+          {
+            "name": "ETHAN NAIR",
+            "full_rank": "Corporal",
+            "hp": null
+          },
+          {
+            "name": "TRISTAN NAIR",
+            "full_rank": "Corporal",
+            "hp": null
+          },
+          {
+            "name": "AMELIA TEO",
+            "full_rank": "Corporal",
+            "hp": null
+          },
+          {
+            "name": "RYAN FONG",
+            "full_rank": "Corporal",
+            "hp": null
+          }
+        ],
+        "LCP": [
+          {
+            "name": "MAYA LIM",
+            "full_rank": "Lance Corporal",
+            "hp": null
+          },
+          {
+            "name": "CHLOE YEO",
+            "full_rank": "Lance Corporal",
+            "hp": null
+          },
+          {
+            "name": "RACHEL LOW",
+            "full_rank": "Lance Corporal",
+            "hp": null
+          }
+        ],
+        "PTE": [
+          {
+            "name": "GABRIEL KOH",
+            "full_rank": "Private",
+            "hp": null
+          },
+          {
+            "name": "JADE ONG",
+            "full_rank": "Private",
+            "hp": null
+          }
+        ]
+      }
+    },
+    "Alpha": {
+      "WO2": [
+        {
+          "name": "AIDEN QUEK",
+          "full_rank": "Warrant Officer 2",
+          "hp": null
+        }
+      ],
+      "WO1": [
+        {
+          "name": "ISAAC ZAINAL",
+          "full_rank": "Warrant Officer 1",
+          "hp": null
+        },
+        {
+          "name": "AIDEN NAIR",
+          "full_rank": "Warrant Officer 1",
+          "hp": null
+        },
+        {
+          "name": "SOPHIE CHIA",
+          "full_rank": "Warrant Officer 1",
+          "hp": null
+        },
+        {
+          "name": "PRIYA ONG",
+          "full_rank": "Warrant Officer 1",
+          "hp": null
+        }
+      ],
+      "SSG": [
+        {
+          "name": "AMELIA NG",
+          "full_rank": "Staff Sergeant",
+          "hp": null
+        },
+        {
+          "name": "FELIX LEE",
+          "full_rank": "Staff Sergeant",
+          "hp": null
+        },
+        {
+          "name": "NICOLE NG",
+          "full_rank": "Staff Sergeant",
+          "hp": null
+        }
+      ],
+      "SGT3": [
+        {
+          "name": "SOPHIE ISMAIL",
+          "full_rank": "Sergeant 3",
+          "hp": null
+        },
+        {
+          "name": "AIDEN ABDULLAH",
+          "full_rank": "Sergeant 3",
+          "hp": null
+        }
+      ],
+      "SGT2": [
+        {
+          "name": "SOPHIE CHAN",
+          "full_rank": "Sergeant 2",
+          "hp": null
+        }
+      ],
+      "SGT1": [
+        {
+          "name": "FELIX TOH",
+          "full_rank": "Sergeant 1",
+          "hp": null
+        },
+        {
+          "name": "PRIYA GOH",
+          "full_rank": "Sergeant 1",
+          "hp": null
+        }
+      ],
+      "SGT": [
+        {
+          "name": "CHLOE SALEH",
+          "full_rank": "Sergeant",
+          "hp": null
+        },
+        {
+          "name": "LEON RAFIQ",
+          "full_rank": "Sergeant",
+          "hp": null
+        },
+        {
+          "name": "VICTOR CHAN",
+          "full_rank": "Sergeant",
+          "hp": null
+        },
+        {
+          "name": "YASMIN ABDULLAH",
+          "full_rank": "Sergeant",
+          "hp": null
+        }
+      ],
+      "CPL": [
+        {
+          "name": "HANNAH RAHMAN",
+          "full_rank": "Corporal",
+          "hp": null
+        },
+        {
+          "name": "MARCUS HO",
+          "full_rank": "Corporal",
+          "hp": null
+        },
+        {
+          "name": "LEON SOH",
+          "full_rank": "Corporal",
+          "hp": null
+        },
+        {
+          "name": "RACHEL NG",
+          "full_rank": "Corporal",
+          "hp": null
+        }
+      ],
+      "LCP": [
+        {
+          "name": "TRISTAN ABDULLAH",
+          "full_rank": "Lance Corporal",
+          "hp": null
+        },
+        {
+          "name": "HANNAH LIM",
+          "full_rank": "Lance Corporal",
+          "hp": null
+        }
+      ],
+      "PTE": [
+        {
+          "name": "GABRIEL TAN",
+          "full_rank": "Private",
+          "hp": null
+        },
+        {
+          "name": "TRISTAN LOW",
+          "full_rank": "Private",
+          "hp": null
+        }
+      ]
+    }
+  }
+}

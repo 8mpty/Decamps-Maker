@@ -1,0 +1,199 @@
+{
+  "organization": "Singapore Civil Defence Force",
+  "personnel": {
+    "CFS": {
+      "MAJ": [
+        {
+          "name": "CALEB LOW",
+          "full_rank": "Major",
+          "hp": null
+        }
+      ],
+      "COL": [
+        {
+          "name": "LUCY MENON",
+          "full_rank": "Colonel",
+          "hp": null
+        }
+      ]
+    },
+    "FIREFIGHTERS": {
+      "Rota 1": {
+        "WO1": [
+          {
+            "name": "HANNAH ABDULLAH",
+            "full_rank": "Warrant Officer 1",
+            "hp": null
+          },
+          {
+            "name": "OLIVER FONG",
+            "full_rank": "Warrant Officer 1",
+            "hp": null
+          }
+        ],
+        "SGT3": [
+          {
+            "name": "RACHEL FONG",
+            "full_rank": "Sergeant 3",
+            "hp": null
+          }
+        ],
+        "SGT2": [
+          {
+            "name": "FELIX SIM",
+            "full_rank": "Sergeant 2",
+            "hp": null
+          }
+        ],
+        "SGT1": [
+          {
+            "name": "KELLY RAHMAN",
+            "full_rank": "Sergeant 1",
+            "hp": null
+          },
+          {
+            "name": "KAI SALEH",
+            "full_rank": "Sergeant 1",
+            "hp": null
+          }
+        ],
+        "LCP": [
+          {
+            "name": "LEON LAU",
+            "full_rank": "Lance Corporal",
+            "hp": null
+          }
+        ]
+      },
+      "Rota 2": {
+        "LTA": [
+          {
+            "name": "JASON TOH",
+            "full_rank": "Lieutenant",
+            "hp": null
+          },
+          {
+            "name": "ZANE KUMAR",
+            "full_rank": "Lieutenant",
+            "hp": null
+          }
+        ],
+        "WO2": [
+          {
+            "name": "CHLOE PILLAI",
+            "full_rank": "Warrant Officer 2",
+            "hp": null
+          }
+        ],
+        "WO1": [
+          {
+            "name": "ZANE GOH",
+            "full_rank": "Warrant Officer 1",
+            "hp": null
+          }
+        ],
+        "SGT1": [
+          {
+            "name": "SAMUEL SIM",
+            "full_rank": "Sergeant 1",
+            "hp": null
+          },
+          {
+            "name": "SOPHIE PILLAI",
+            "full_rank": "Sergeant 1",
+            "hp": null
+          }
+        ],
+        "CPL": [
+          {
+            "name": "ZANE SOH",
+            "full_rank": "Corporal",
+            "hp": null
+          }
+        ]
+      },
+      "Rota 3": {
+        "LTA": [
+          {
+            "name": "GRACE SOH",
+            "full_rank": "Lieutenant",
+            "hp": null
+          },
+          {
+            "name": "CHLOE ABDULLAH",
+            "full_rank": "Lieutenant",
+            "hp": null
+          },
+          {
+            "name": "RYAN PILLAI",
+            "full_rank": "Lieutenant",
+            "hp": null
+          }
+        ],
+        "WO2": [
+          {
+            "name": "SAMUEL FONG",
+            "full_rank": "Warrant Officer 2",
+            "hp": null
+          }
+        ],
+        "SGT2": [
+          {
+            "name": "ISAAC CHIA",
+            "full_rank": "Sergeant 2",
+            "hp": null
+          }
+        ],
+        "LCP": [
+          {
+            "name": "TRISTAN LIM",
+            "full_rank": "Lance Corporal",
+            "hp": null
+          }
+        ]
+      }
+    },
+    "ALPHA": {
+      "LTA": [
+        {
+          "name": "VICTOR WEE",
+          "full_rank": "Lieutenant",
+          "hp": null
+        }
+      ],
+      "WO2": [
+        {
+          "name": "ISAAC YAP",
+          "full_rank": "Warrant Officer 2",
+          "hp": null
+        },
+        {
+          "name": "RYAN TEO",
+          "full_rank": "Warrant Officer 2",
+          "hp": null
+        }
+      ],
+      "CPL": [
+        {
+          "name": "RYAN LIM",
+          "full_rank": "Corporal",
+          "hp": null
+        }
+      ],
+      "LCP": [
+        {
+          "name": "NICOLE SULEIMAN",
+          "full_rank": "Lance Corporal",
+          "hp": null
+        }
+      ],
+      "PTE": [
+        {
+          "name": "ZANE HO",
+          "full_rank": "Private",
+          "hp": null
+        }
+      ]
+    }
+  }
+}
