@@ -34,7 +34,7 @@ class AppConstants {
     'Rescue - RTA',
     'Rescue - TTJ', 
     'Rescue - GAS LEAK', 
-    'Rescue -  INDUSTRIAL/DOMESTIC', 
+    'Rescue - INDUSTRIAL/DOMESTIC', 
     'Rescue - LOCKED DOOR', 
     'Rescue - SUICIDE', 
     'Medical - CARDIAC ARREST P1+',
@@ -42,5 +42,5 @@ class AppConstants {
     'Environmental - OIL SPILLAGE',
     'Environmental - RTA SPILLAGE',
     'CBRE - CHEMICAL AGENT',
-    ];
+  ];
 }
